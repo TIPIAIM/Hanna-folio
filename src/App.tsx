@@ -104,7 +104,7 @@ function App() {
         <div className="hero-copy">
           <div className="hero-kicker"><span className="kicker-line"/>{t('Communication, médias et entrepreneuriat','Communications, media and entrepreneurship')}</div>
           <h1>Mamy Hana<br/><span>Soumah<span className="hero-dot">.</span></span></h1>
-          <p className="hero-statement">{t('Journaliste et fondatrice de PLAYZONE','Communicator and founder of PLAYZONE')}</p>
+          <p className="hero-statement">{t('Communicante et fondatrice de PLAYZONE','Communicator and founder of PLAYZONE')}</p>
           <p className="hero-description">{t('À Conakry, je travaille à la communication du Fonds d’Aide au Développement du Sport. Je réalise aussi des reportages photo et vidéo et j’accompagne les clubs dans la gestion de leurs réseaux sociaux.','I work in communications at the Sports Development Support Fund in Conakry. I also produce photo and video stories and manage social media for sports clubs.')}</p>
           <div className="hero-actions">
             <a href="#projects" className="btn primary">{t('Mes réalisations','Explore my work')}<ArrowUpRight size={19}/></a>
