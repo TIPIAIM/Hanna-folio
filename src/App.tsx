@@ -104,7 +104,7 @@ function App() {
         <div className="hero-copy">
           <div className="hero-kicker"><span className="kicker-line"/>{t('Communication, médias et entrepreneuriat','Communications, media and entrepreneurship')}</div>
           <h1>Mamy Hana<br/><span>Soumah<span className="hero-dot">.</span></span></h1>
-          <p className="hero-statement">{t('Journaliste et fondatrice de PLAYZONE','Journalist and founder of PLAYZONE')}</p>
+          <p className="hero-statement">{t('Journaliste et fondatrice de PLAYZONE','Communicator and founder of PLAYZONE')}</p>
           <p className="hero-description">{t('À Conakry, je travaille à la communication du Fonds d’Aide au Développement du Sport. Je réalise aussi des reportages photo et vidéo et j’accompagne les clubs dans la gestion de leurs réseaux sociaux.','I work in communications at the Sports Development Support Fund in Conakry. I also produce photo and video stories and manage social media for sports clubs.')}</p>
           <div className="hero-actions">
             <a href="#projects" className="btn primary">{t('Mes réalisations','Explore my work')}<ArrowUpRight size={19}/></a>
@@ -137,7 +137,7 @@ function App() {
         </div>
         <div className="about-copy">
           <div className="eyebrow"><span/>{t('À propos','About me')}</div>
-          <h2>{t('Du journalisme à l’entrepreneuriat','From journalism to entrepreneurship')}</h2>
+          <h2>{t('De la communication à l’entrepreneuriat','From communications to entrepreneurship')}</h2>
           <p className="lead">{t('J’ai créé PLAYZONE pour faire connaître les athlètes et montrer ce qui se passe sur le terrain.','I started PLAYZONE to introduce people to the athletes and show what happens on the field.')}</p>
           <p>{t('Diplômée de l’Université Mercure International en communication et journalisme, je couvre des compétitions et des événements culturels en Guinée. Chez PLAYZONE, je choisis les sujets avec mon équipe et je participe aux reportages, de la prise de vue au montage.','I studied communication and journalism at Université Mercure International and cover sports and cultural events in Guinea. At PLAYZONE, I work with my team to decide which stories to cover. I also shoot and edit footage.')}</p>
           <div className="about-meta">
