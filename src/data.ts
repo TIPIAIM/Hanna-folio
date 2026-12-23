@@ -5,7 +5,7 @@ export const tr = (fr: string, en: string): Localized => ({ fr, en })
 export const profile = {
   name: 'Mamy Hana Soumah',
   email: import.meta.env.VITE_CONTACT_EMAIL ?? 'soumahhhhhhhh@mail.com',
-  phone: import.meta.env.VITE_CONTACT_PHONE ?? '+224620522418',
+  phone: import.meta.env.VITE_CONTACT_PHONE ?? '+224614995773',
   city: import.meta.env.VITE_CONTACT_CITY || 'Conakry, Guinée',
   cvEnabled: import.meta.env.VITE_SHOW_CV !== 'false',
   site: import.meta.env.VITE_SITE_URL || '',
@@ -14,7 +14,7 @@ export const profile = {
 
 export const experiences = [
   { org:'FADES', role:tr('Assistante en communication et relations publiques','Communications & public relations assistant'), date:tr('Depuis mars 2026','Since March 2026'), description:tr('Je rédige les courriers et les notes de service du Fonds. Je prépare aussi des propositions de partenariat et des dossiers de sponsoring.','I draft correspondence, internal notices, partnership proposals and sponsorship packages.'), image: 'hana-fades' },
-  { org:'PLAYZONE', role:tr('Fondatrice & directrice','Founder & director'), date:tr('Depuis juin 2025','Since June 2025'), description:tr('Je dirige la rédaction, j’organise les tournages et je travaille avec nos partenaires.','I lead the editorial team, organise shoots and work with our partners.'), image:'reportage-terrain' },
+  { org:'PLAYZONE', role:tr('Fondatrice & directrice','Founder & director'), date:tr('Depuis juin 2025','Since June 2025'), description:tr('Je dirige la rédaction, j’organise les tournages et je travaille avec nos partenaires.','I lead the editorial team, organise shoots and work with our partners.'), image:'reportage-terrain' },//
   { org:'WEEK-END PLAYZONE',role:tr('Commissaire générale','General commissioner'),date:tr('Éditions événementielles','Event editions'), description:tr('Je planifie les activités et je veille au bon déroulement du week-end.','I plan the activities and oversee the event throughout the weekend.'),image:'weekend-playzone' },
   { org:'2K STUDIO',role:tr('Community manager','Community manager'),date:tr('Octobre – mai','October – May'),description:tr('Je préparais les publications et j’échangeais avec les abonnés sur les réseaux sociaux.','I planned social media posts and talked with followers.'), image:null },
   { org:'GENIUSBET',role:tr('Commerciale','Sales representative'),date:tr('Juin – juillet 2024','June – July 2024'),description:tr('Je présentais les services aux nouveaux clients et je leur montrais comment les utiliser.','I introduced new customers to our services and showed them how to use them.'), image:null },
@@ -55,9 +55,42 @@ export const gallery: Photo[] = [
  {image:'basket-fauteuil',title:tr('Basketball en fauteuil','Wheelchair basketball'),category:'field'},
  {image:'weekend-playzone',title:tr('Week-end PLAYZONE','PLAYZONE weekend'),category:'design',fit:'contain'},
  {image:'celebration',title:tr('Un moment de célébration','A moment of celebration'),category:'event'},
- {image:'reportage-terrain',title:tr('Reportage sur le terrain','Reporting from the field'),category:'field',position:'50% 25%'},
+
+ {image:'celebration1',title:tr('Un moment ','A moment '),category:'event'},
+ {image:'celebration2',title:tr('Un moment','A moment '),category:'event'},
+ {image:'celebration3',title:tr('Un moment ','A moment'),category:'event'},
+ {image:'celebration4',title:tr('Un moment','A moment'),category:'event'},
+ {image:'celebration5',title:tr('Un moment ','A moment '),category:'event'},
+ {image:'celebration6',title:tr('Un moment','A moment '),category:'event'},
+ {image:'celebration7',title:tr('Un moment ','A moment'),category:'event'},
+//{image:'celebration8',title:tr('Un moment','A moment '),category:'event'},
+ {image:'celebration9',title:tr('Un moment ','A moment'),category:'event'},
+ {image:'celebration10',title:tr('Un moment','A moment'),category:'event'},
+ {image:'celebration11',title:tr('Un moment ','A moment '),category:'event'},
+ {image:'celebration12',title:tr('Un moment','A moment '),category:'event'},
+ {image:'celebration13',title:tr('Un moment ','A moment'),category:'event'},
+ 
+
+
+
+  {image:'reportage-terrain',title:tr('Reportage sur le terrain','Reporting from the field'),category:'field',position:'50% 25%'},
+
  {image:'soiree-awards',title:tr('Affiche Soirée Awards','Awards Night poster'),category:'design',fit:'contain'},
  {image:'football',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football1',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football2',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football3',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football4',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football5',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football6',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football7',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football8',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football9',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+ {image:'football10',title:tr('Au cœur du football','At the heart of football'),category:'field'},
+
+ 
+
+
  {image:'hana-fades',title:tr('Portrait en milieu professionnel','Portrait at work'),category:'portrait',position:'50% 30%'},
  {image:'equipe-basket',title:tr('Collectif sur le parquet','Team on the court'),category:'field'},
  {image:'partenariat-media',title:tr('Visuel de partenariat média','Media partnership visual'),category:'design',fit:'contain'},

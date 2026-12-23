@@ -3,11 +3,41 @@ export const imageWidths: Record<string, { sm: number; lg: number }> = {
   'all-star-game': { sm: 512, lg: 1080 },
   'basket-fauteuil': { sm: 512, lg: 864 },
   'celebration': { sm: 640, lg: 1500 },
+
+  'celebration1': { sm: 640, lg: 1500 },
+  'celebration2': { sm: 640, lg: 1500 },
+  'celebration3': { sm: 640, lg: 1500 },
+  'celebration4': { sm: 640, lg: 1500 },
+  'celebration5': { sm: 640, lg: 1500 },
+  'celebration6': { sm: 640, lg: 1500 },
+  'celebration7': { sm: 640, lg: 1500 },
+  'celebration8': { sm: 640, lg: 1500 },
+  'celebration9': { sm: 640, lg: 1500 },
+  'celebration10': { sm: 640, lg: 1500 },
+  'celebration11': { sm: 640, lg: 1500 },
+  'celebration12': { sm: 640, lg: 1500 },
+  'celebration13': { sm: 640, lg: 1500 },
+
+
+
   'collectif': { sm: 640, lg: 1500 },
   'coulisses': { sm: 640, lg: 1500 },
   'couverture': { sm: 427, lg: 1000 },
   'equipe-basket': { sm: 512, lg: 864 },
   'football': { sm: 640, lg: 1500 },
+  'football1': { sm: 640, lg: 1500 },
+  'football2': { sm: 640, lg: 1500 },
+  'football3': { sm: 640, lg: 1500 },
+  'football4': { sm: 640, lg: 1500 },
+  'football5': { sm: 640, lg: 1500 },
+  'football6': { sm: 640, lg: 1500 },
+  'football7': { sm: 640, lg: 1500 },
+  'football8': { sm: 640, lg: 1500 },
+  'football9': { sm: 640, lg: 1500 },
+  'football10': { sm: 640, lg: 1500 },
+
+
+
   'hana-fades': { sm: 480, lg: 1126 },
   'hana-hero': { sm: 466, lg: 1091 },
   'hana-portrait': { sm: 505, lg: 1184 },
