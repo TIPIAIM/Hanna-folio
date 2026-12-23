@@ -36,6 +36,8 @@ export const projects = [
 ]
 
 export const coverage = [
+    { name:'La couverture du FestibeG. ', service:tr('Coordinatrice de l’équipe de production et gestion des plateformes du Fades','Coordinator of the production team and platform management at Fades') },
+
   { name:'Jeux universitaires de Guinée', service:tr('Couverture des rencontres universitaires','University sports coverage') },
   { name:'Championnat guinéen de basketball', service:tr('Photos et vidéos des équipes et des matchs','Team and game photography and video') },
   { name:'Championnat guinéen de tennis de table', service:tr('Couverture de la compétition','Table tennis championship coverage') },
@@ -96,6 +98,10 @@ export const gallery: Photo[] = [
  {image:'partenariat-media',title:tr('Visuel de partenariat média','Media partnership visual'),category:'design',fit:'contain'},
  {image:'tribunes',title:tr('Ambiance des tribunes','Atmosphere in the stands'),category:'field'},
  {image:'hana-portrait',title:tr('Portrait studio','Studio portrait'),category:'portrait',position:'50% 22%'},
+
+ 
+
+
  {image:'jour-de-match',title:tr('Jour de match','Match day'),category:'field'},
  {image:'coulisses',title:tr('Les coulisses du reportage','Behind the scenes of reporting'),category:'field'},
  {image:'couverture',title:tr('Instant de reportage','A reporting moment'),category:'field'},
